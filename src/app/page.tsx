@@ -193,7 +193,7 @@ export default function DockerForgeApp() {
                 });
                 break;
               case "run_success":
-                updateStepStatus("run", "success");
+                updateStepStatus("run", "success", "Container verified ✓");
                 setTerminalLogs((prev) => [...prev, `[Verification] ${message}`]);
                 break;
               case "error":
@@ -344,6 +344,13 @@ export default function DockerForgeApp() {
               className="text-xs bg-zinc-800/40 hover:bg-zinc-800 hover:text-white border border-zinc-850 px-2.5 py-1 rounded-md transition"
             >
               Go Gin Framework
+            </button>
+            <button
+              type="button"
+              onClick={() => loadExample("https://github.com/hagopj13/node-express-boilerplate")}
+              className="text-xs bg-zinc-800/40 hover:bg-zinc-800 hover:text-white border border-zinc-850 px-2.5 py-1 rounded-md transition"
+            >
+              Node Express Boilerplate
             </button>
           </div>
         </section>
